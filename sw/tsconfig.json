@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "es2022",
+    "lib": ["es2022", "webworker"],
+    "module": "esnext",
+    "moduleDetection": "legacy",
+    "strict": true,
+    "types": [],
+    "outDir": "../.build/sw",
+    "rootDir": "."
+  },
+  "include": ["sw.ts"]
+}

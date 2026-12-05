@@ -1,0 +1,10 @@
+{
+  "name": "Markdown",
+  "short_name": "Markdown",
+  "description": "A private Markdown editor with live preview. Everything stays in your browser.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#f6f7f9",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
